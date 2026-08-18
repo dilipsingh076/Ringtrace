@@ -1,0 +1,48 @@
+{
+  "name": "ringtrace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fraud-ring detection over a payment graph, backed by CognoDB (openCypher over Bolt). Next.js 15 App Router.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "seed": "tsx --conditions=react-server scripts/seed.ts",
+    "seed:dry": "tsx --conditions=react-server scripts/seed.ts --dry-run",
+    "seed:verify": "tsx --conditions=react-server scripts/seed.ts --verify",
+    "verify": "tsx --conditions=react-server scripts/verify-queries.ts"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.62.0",
+    "neo4j-driver": "^5.28.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "server-only": "^0.0.1",
+    "zustand": "^5.0.2"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.6",
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "dotenv": "^16.4.7",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^15.5.23",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.67.0"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  },
+  "browserslist": [
+    "chrome >= 111",
+    "edge >= 111",
+    "firefox >= 111",
+    "safari >= 16.4",
+    "not dead"
+  ]
+}
